@@ -4,7 +4,7 @@
 ![rank](https://make.fun/badge/u-kiencx-santa-s-funniest-excuse-for-the-wrong-gift-06e65aec/kampungamanah/santa-gift-b32/rank.svg)
 ![reward](https://make.fun/badge/u-kiencx-santa-s-funniest-excuse-for-the-wrong-gift-06e65aec/kampungamanah/santa-gift-b32/reward.svg)
 
-Bounty: https://make.fun/c/u-kiencx-santa-s-funniest-excuse-for-the-wrong-gift-06e65aec
+Bounty: https://make.fun/bounty/u-kiencx-santa-s-funniest-excuse-for-the-wrong-gift-06e65aec
 
 One funny English line: Santa's excuse for delivering the wrong gift.
 `main.py` scores 12 original candidates in-program (concrete specifics,
