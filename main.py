@@ -63,7 +63,22 @@ def score(line, specifics):
     return points
 
 
+def validate_candidates():
+    """Guard the benchmark claims: enough unique candidates, and every
+    claimed specific must actually appear in its line (no inflated counts)."""
+    assert len(CANDIDATES) >= 10, len(CANDIDATES)
+    seen = set()
+    for line, specifics in CANDIDATES:
+        assert line not in seen, line
+        seen.add(line)
+        assert len(specifics) >= 3, line
+        low = line.lower()
+        missing = [s for s in specifics if s.lower() not in low]
+        assert not missing, (line, missing)
+
+
 def main():
+    validate_candidates()
     scored = [(score(line, spec), line, spec) for line, spec in CANDIDATES]
     scored.sort(key=lambda item: (-item[0], item[1]))
     best_score, best, specifics = scored[0]

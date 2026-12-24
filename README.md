@@ -9,7 +9,10 @@ Bounty: https://make.fun/c/u-kiencx-santa-s-funniest-excuse-for-the-wrong-gift-0
 One funny English line: Santa's excuse for delivering the wrong gift.
 `main.py` scores 12 original candidates in-program (concrete specifics,
 contrast in the final clause, Santa's voice, twist payoff, length) and
-writes the winner to `/output/entry.txt`.
+writes the winner to `/output/entry.txt`. Before scoring it validates
+that there are at least 10 unique candidates and that every claimed
+specific actually appears in its line, so the counts below cannot be
+inflated by specifics that are not in the text.
 
 Winner:
 
